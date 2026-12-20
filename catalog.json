@@ -69,6 +69,18 @@
       "createdAt": "2026-12-16"
     },
     {
+      "id": "euroinvoice-eu-vat-pdf",
+      "title": "EuroInvoice: EU VAT & B2B PDF Invoices",
+      "platform": "shopify",
+      "category": "Shopify B2B",
+      "status": "Live Beta (Deployed)",
+      "pricing": "Free (15/mo) · $19/mo Pro (14-day trial)",
+      "summary": "Sequential EU VAT-compliant A4 PDF invoices for Shopify B2B & B2C stores with automatic cross-border Reverse Charge clause, live VIES checks, accountant CSV register export, and zero-PII database architecture.",
+      "outputs": ["A4 Unicode PDF", "Sequential EU Numbers", "Auto Reverse Charge", "Accountant CSV", "Zero-PII Storage"],
+      "url": "https://euroinvoice-web-production.up.railway.app/privacy",
+      "createdAt": "2026-12-20"
+    },
+    {
       "id": "eurob2b-vat-moq",
       "title": "EuroB2B: VAT Toggle & MOQ",
       "platform": "shopify",
