@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fantom Studio — Production Web Scrapers &amp; Shopify B2B Apps</title>
+  <meta name="description" content="Production Apify web scrapers (Google Ads, Meta Ads, LinkedIn Ads, Shopify App Store) and Shopify B2B apps by Fantom Studio. Commission a custom scraper or Shopify app." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">FS</span>
+        <span>Fantom Studio</span>
+      </a>
+      <nav class="nav">
+        <a id="nav-apify" href="https://apify.com/fantom_studio" target="_blank" rel="noopener">Apify Store</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#custom" class="nav-cta">Commission a build</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">DATA PIPELINES &amp; COMMERCE TOOLS</p>
+      <h1>Production scrapers &amp; Shopify apps — built for reliability.</h1>
+      <p class="lead">
+        Fast, pay-per-event Apify Actors and native Shopify B2B apps built by <strong>Fantom Studio</strong>.
+        Zero results charge $0. Need a private scraper for a specific portal or custom Shopify integration?
+      </p>
+      <div class="hero-actions">
+        <a id="hero-apify" class="btn btn-primary" href="https://apify.com/fantom_studio" target="_blank" rel="noopener">Browse on Apify</a>
+        <a class="btn btn-secondary" href="mailto:fedja@rugbuster.io?subject=Custom%20Scraper%20or%20Shopify%20App%20Quote">Commission a custom build</a>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><strong id="stat-total">—</strong><span>Products</span></div>
+        <div class="stat"><strong id="stat-apify">—</strong><span>Public on Apify</span></div>
+        <div class="stat"><strong id="stat-shopify">—</strong><span>Shopify Apps</span></div>
+        <div class="stat"><strong id="stat-categories">—</strong><span>Categories</span></div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search scrapers, fields, platforms (e.g. Meta, VIES, pricing)..." aria-label="Search catalog" />
+        <select id="sort" aria-label="Sort products">
+          <option value="newest">Newest first</option>
+          <option value="az">A &rarr; Z</option>
+          <option value="platform">By platform</option>
+        </select>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+      <p class="empty hidden" id="empty">No tools match your search. <a href="#custom">Commission a custom build</a>.</p>
+    </section>
+
+    <section id="custom" class="custom-cta">
+      <div>
+        <h2>Need a scraper or Shopify app that isn&apos;t listed?</h2>
+        <p>
+          We build private, production-grade Apify Actors (real estate portals, B2B directories, e-commerce catalogs, ad libraries)
+          and Shopify Online Store 2.0 / Functions apps. Send the target URL and fields you need for a fast fixed quote.
+        </p>
+      </div>
+      <div class="custom-actions">
+        <a class="btn btn-primary" href="mailto:fedja@rugbuster.io?subject=Custom%20Build%20Request">Email fedja@rugbuster.io</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> Fantom Studio &middot; Belgrade, Serbia</span>
+      <span id="affiliate-note" class="affiliate-note"></span>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "studio": {
+    "name": "Fantom Studio",
+    "tagline": "Production Web Scrapers & Shopify B2B Apps",
+    "email": "fedja@rugbuster.io",
+    "apifyProfileUrl": "https://apify.com/fantom_studio",
+    "apifyReferralCode": "",
+    "location": "Belgrade, Serbia"
+  },
+  "products": [
+    {
+      "id": "shopify-app-store-scraper",
+      "title": "Shopify App Store Scraper",
+      "platform": "apify",
+      "category": "E-commerce",
+      "status": "Live & Listed",
+      "pricing": "$0.75 / 1K apps · $0.50 / 1K reviews",
+      "summary": "Fast HTTP + Cheerio extractor (256 MB RAM, no browser) for Shopify App Store search, categories, normalized USD pricing plans, Built for Shopify badges, rating histograms, and merchant reviews.",
+      "outputs": ["pricingPlans", "priceMonthlyUsd", "builtForShopify", "ratingDistribution", "merchantReviews", "developerReply"],
+      "url": "https://apify.com/fantom_studio/shopify-app-store-scraper",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "meta-ads-library-scraper",
+      "title": "Meta & Facebook Ads Library Scraper",
+      "platform": "apify",
+      "category": "Ad Intelligence",
+      "status": "Live & Listed",
+      "pricing": "$0.50 / 1K ads · $0 on empty",
+      "summary": "Extract public Facebook & Instagram ads from Meta Ad Library with creative variants, carousel cards, video/image assets, delivery dates, and EU DSA reach — optimized with CDN proxy bypass.",
+      "outputs": ["adArchiveId", "pageName", "bodyText", "images & videos", "carousel cards", "euTotalReach"],
+      "url": "https://apify.com/fantom_studio/meta-ads-library-scraper",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "linkedin-ad-library-scraper",
+      "title": "LinkedIn Ad Library Scraper",
+      "platform": "apify",
+      "category": "Ad Intelligence",
+      "status": "Live & Listed",
+      "pricing": "$0.50 / 1K ads · $0.50 / 1K EU details",
+      "summary": "Pure HTTP + Cheerio LinkedIn Ad Library scraper (256 MB RAM, zero browser) capturing B2B ad copy, paid-by entity, destination URLs, EU impression ranges, country splits, and targeting signals.",
+      "outputs": ["adId", "advertiser", "paidBy", "euImpressions", "countryBreakdown", "targetingCategories"],
+      "url": "https://apify.com/fantom_studio/linkedin-ad-library-scraper",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "google-ads-transparency-scraper",
+      "title": "Google Ads Transparency Scraper",
+      "platform": "apify",
+      "category": "Ad Intelligence",
+      "status": "Live & Listed",
+      "pricing": "$1.00 / 1K ads · $2.00 / 1K EU details",
+      "summary": "Monitor competitor Google Search, Display, and YouTube ads by domain or advertiser ID with creative previews, ad formats, active date windows, and optional EU DSA impression & targeting data.",
+      "outputs": ["advertiserId", "creativeId", "previewUrl", "format", "euImpressions", "euTargeting"],
+      "url": "https://apify.com/fantom_studio/google-ads-transparency-scraper",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "rugbuster-apify-actor",
+      "title": "RugBuster Solana Token Check",
+      "platform": "apify",
+      "category": "Web3 & Risk",
+      "status": "Live on Apify",
+      "pricing": "Public Actor",
+      "summary": "Automated on-chain risk and liquidity check for Solana SPL tokens — designed for AI agents, trading bots, and due-diligence pipelines.",
+      "outputs": ["mint", "riskScore", "liquidity", "authorities", "holders"],
+      "url": "https://apify.com/fantom_studio/rugbuster-apify-actor",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "eurob2b-vat-moq",
+      "title": "EuroB2B: VAT Toggle & MOQ",
+      "platform": "shopify",
+      "category": "Shopify B2B",
+      "status": "Ready for Shopify Review",
+      "pricing": "Free tier · $19/mo Pro (14-day trial)",
+      "summary": "Native Shopify Online Store 2.0 dual incl./excl. VAT price display, live EU VIES VAT ID verification with cross-border reverse charge tax exemption, CSV audit log, and checkout MOQ validation via Shopify Functions.",
+      "outputs": ["Dual VAT Price Block", "Live EU VIES API", "Auto Reverse Charge", "Checkout MOQ Function", "Audit CSV"],
+      "url": "https://youtu.be/Oa1SSKkdSd0",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "shopify-search-watch",
+      "title": "Shopify Search Watch",
+      "platform": "shopify",
+      "category": "Shopify E-commerce",
+      "status": "In Shopify Review",
+      "pricing": "$19/mo",
+      "summary": "Automated daily storefront search monitor for Shopify merchants — catches broken search queries, zero-result keywords, and missing top products before you lose sales.",
+      "outputs": ["Daily Search Checks", "Zero-Result Alerts", "Catalog Drift Detection", "Merchant Reports"],
+      "url": "mailto:fedja@rugbuster.io?subject=Shopify%20Search%20Watch%20Early%20Access",
+      "createdAt": "2026-12-18"
+    }
+  ]
+}
